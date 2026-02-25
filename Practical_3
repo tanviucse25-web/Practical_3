@@ -1,0 +1,30 @@
+<html>
+<title>Practical_3</title>
+<h4>Image</h4>
+<img src="https://tse3.mm.bing.net/th/id/OIP.wZhhjBVUxhwuPh5AoRv5ygHaEJ?pid=Api&P=0&h=180">
+</html>
+<a href="Practical-1"><br>Click Here</a>
+practical-one 12.html
+<body bgcolor="Navyblue">
+<h1>Tanvi Upase</h1>
+<h3>CS25051</h3>
+<ol>
+<li>Maths</li>
+<li>Science</li>
+<li>English</li>
+</ol>
+<ul>
+<li>Maths</li>
+<li>Science</li>
+<li>English</li>
+</ul>
+<dl>
+<dt> I am telling about SEC A
+</dt>
+<dd>Smart</dd>
+<dd>Good in study</dd>
+<dd>Hardworking</dd>
+<dd>Creative</dd>
+</dl>
+</body>
+</html>
